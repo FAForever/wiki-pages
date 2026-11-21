@@ -2,7 +2,7 @@
 title: Custom AIs
 description: 
 published: true
-date: 2026-09-05T21:18:00.176Z
+date: 2026-11-21T10:24:51.095Z
 tags: 
 editor: markdown
 dateCreated: 2023-03-21T22:17:51.972Z
@@ -218,6 +218,9 @@ Rainbow Cup tournaments have been held every 6-12 months, the most recent of whi
 These tournaments typically pit 2 human teams against each other, with the AI featuring as a 3rd (and/or 4th) team in the game.  When one human team loses, the other human team wins the match.
 
 Casts of the recent games have been shown on the [FAForever youtube channel](https://www.youtube.com/@ForgedAllianceForever), and are linked further below.
+
+#### Rainbow Cup IX (February 2026)
+[Rainbow Cup IX Playlist](https://www.youtube.com/playlist?list=PL0nxuIUIjpFtND4t6rH7BeH8BGAzNulx4)
 
 #### Rainbow Cup VIII (February-March 2025)
 This tournament featured 2 teams of 4 human players fighting each other, with AI featuring in a variety of ways, sometimes as a teammate (similarly to Rainbow Cup VII), and sometimes as enemy team(s).
