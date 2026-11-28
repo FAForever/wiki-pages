@@ -2,7 +2,7 @@
 title: Orders - Advanced
 description: 
 published: true
-date: 2024-03-04T13:33:50.713Z
+date: 2026-11-28T07:22:35.137Z
 tags: 
 editor: markdown
 dateCreated: 2023-08-26T15:12:20.626Z
@@ -40,6 +40,7 @@ This is intentional. Due to an engine bug, the transports may assign tech 1 unit
   <source src="/hotkeys/orders-advanced/load-into-transport.mp4" type="video/mp4">
 </video>
 
+The 'applies immediately' variant of this hotkey is equivalent to pressing stop before loading, so clears the command queue to apply immediately.
 
 ## Interrupt navigation of engineers
 
