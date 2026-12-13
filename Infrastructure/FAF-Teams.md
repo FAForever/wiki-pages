@@ -2,7 +2,7 @@
 title: FAF Teams
 description: 
 published: true
-date: 2026-12-13T21:49:05.818Z
+date: 2026-12-13T22:02:31.710Z
 tags: 
 editor: markdown
 dateCreated: 2021-08-31T09:45:45.963Z
@@ -265,6 +265,7 @@ For more information, see the following page:
 * HotCheese
 
 #### Inactive Members
+
 * Blodir
 * SpikeyNoob
 * Turinturambar
@@ -296,7 +297,7 @@ Associates and Senior Members contribute through one or more of:
 - **Senior Member**
   - Actively contribute, typically across several areas, through discussions and pull requests
   - Final say on balance changes, decided by clear consensus or, when there is none, by majority vote
-  - Approve and merge balance pull requests once the team has agreed to the change (GitHub account required); each pull request needs 2 approvals from Senior Members, with the author counting as one and the team lead counting as a Senior Member
+  - Approve and merge balance pull requests that the team has accepted (GitHub account required); merge requires 2 approvals from Senior Members. If the author is a Senior Member, that counts as 1 approval.
   - Can call a vote on any team matter, such as balance changes, membership, team lead elections, and statute changes
   - Balance Team Discord role, in-game avatar, and forum flair
 - ↓ **Election:** the team lead is elected by majority vote of Senior Members or appointed by the previous team lead, with a 3-month cooldown between elections in normal situations.
