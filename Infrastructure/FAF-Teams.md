@@ -2,7 +2,7 @@
 title: FAF Teams
 description: 
 published: true
-date: 2026-12-13T19:40:12.358Z
+date: 2026-12-13T21:49:05.818Z
 tags: 
 editor: markdown
 dateCreated: 2021-08-31T09:45:45.963Z
@@ -260,14 +260,16 @@ For more information, see the following page:
 * Sainse
  
 #### Associates
- 
+
+* Khal
+* HotCheese
+
+#### Inactive Members
+* Blodir
 * SpikeyNoob
 * Turinturambar
-* Khal
-* Blodir
 * ZLO
-* HotCheese
- 
+
 #### Team Statute
  
 **Goal:** continuously balance FAF's gameplay to make it more fun, fair, and engaging.
