@@ -2,7 +2,7 @@
 title: FAF Teams
 description: 
 published: true
-date: 2026-09-28T19:51:01.814Z
+date: 2026-12-13T19:40:12.358Z
 tags: 
 editor: markdown
 dateCreated: 2021-08-31T09:45:45.963Z
@@ -249,58 +249,73 @@ For more information, see the following page:
 
 ### Balance Team
 #### Team Lead
-
-- Nomander
-
-#### Members
-
-- Tagada
-- Archsimkat
-- Rhaelya
-- Sainse
-
+ 
+* Nomander
+ 
+#### Senior Members
+ 
+* Tagada
+* Archsimkat
+* Rhaelya
+* Sainse
+ 
 #### Associates
-
-- SpikeyNoob
-- Turinturambar
-- Khal
-- Blodir
-- ZLO
-- HotCheese
-
-#### Policies
-
-##### Team Membership
-❖ Interested applicants apply by messaging the team lead.
-❖ Applicants are discussed and voted on by the team members with a majority required to join, with the team leader being the tiebreak.
-❖ If accepted new members become balance associates.
-❖ Applicants are expected to have at least one of the following: game design knowledge, LUA coding knowledge being familiar with fa repo or be an experienced player with a good understanding of the competitive gameplay.
-❖ New members are accepted on a trial period that lasts up to 3 months.
-❖ Team members may be removed, by the team leader or a majority vote, due to inactivity or being no longer suitable for the position.
-
-##### Team Leader
-❖ The team leader acts as the point of contact with the board and other teams.
-❖ The team leader is elected by the balance members with a majority vote or by the previous team leader.
-❖ Any team member can call for team lead election at any time with a 3 month cooldown period in normal situations.
-
-##### Member
-❖ Member of the Balance team is expected to actively work towards team's goals and responsibilities. This is achieved by discussing balance matters with the team, creating and reviewing Pull requests in the repository, and taking part in meetings.
-❖ Members of the Balance team, alongside the team lead, decide on individual balance changes as well as the general direction of balance.
-❖ Members get a vote in all matters concerning the balance team: team membership, team leader election and the policy of the team.
-❖ To become a member you have to actively contribute as a balance associate for at least 6 months and get an approval of the team lead and super majority (75%) of current members.
-
-##### Associate
-❖ Balance associates are either newer contributors or less experienced contributors.
-❖ Balance associates are expected to contribute in at least one area of team's responsibilities.
-❖ Balance associates don't get to vote on any matters concerning the balance team and they don't decide upon balance changes. That doesn't mean that their feedback isn't welcome nor that it won't impact what gets changed. It simply means they do not have a final say in those matters.
-❖ Activity requirements are less strict for the associates compared to members.
-
-##### Team responsibilities
-❖ The main goal of the Balance team is the continous balancing of FAF's gameplay to make it more fun, fair, and engaging.
-❖ Roll-out patches to fix any bugs and introduce new features
-❖ Prepare patchnotes and explain to the community the reasons behind changes made in the patch
-❖ Engage with the community and collect feedback
-
+ 
+* SpikeyNoob
+* Turinturambar
+* Khal
+* Blodir
+* ZLO
+* HotCheese
+ 
+#### Team Statute
+ 
+**Goal:** continuously balance FAF's gameplay to make it more fun, fair, and engaging.
+ 
+##### Areas of contribution
+Associates and Senior Members contribute through one or more of:
+- **Creating** balance changes that promote competitive and/or engaging gameplay, ranging from simple stat adjustments to unit reworks and mechanic changes.
+- **Reviewing** new features that affect gameplay, such as game mechanics or UI enhancements, as well as other contributors' balance changes.
+- **Verifying** changes and ideas through sandbox tests, multiplayer test games, replay analysis of individual games, calculations of unit stats and mechanic values, or statistics on trends across many games or past patches.
+- **Explaining** the reasons behind balance changes to the community.
+- **Engaging** constructively with the community on Discord, the forums, GitHub, and in-game.
+- **Presenting** community perspectives to the rest of the team.
+ 
+##### Roles
+ 
+- ↓ **Joining:** message the team lead with your FAF name, the areas you'd like to contribute in, and any related experience you have. Senior Members then decide by majority vote.
+- **Associate**
+  - Newer or less experienced contributors
+  - Contribute in one or more areas through discussions and pull requests
+  - No vote or merge approvals, but their input is valued in team decisions
+  - Less strict activity requirements, but new Associates' participation is still reviewed closely
+  - Balance Associate Discord role
+- ↓ **Promotion:** Associates can request a promotion by showing how their contributions display an in-depth understanding of competitive game balance and how a wide variety of changes can affect it, which needs the approval of the team lead and 75% of Senior Members.
+- **Senior Member**
+  - Actively contribute, typically across several areas, through discussions and pull requests
+  - Final say on balance changes, decided by clear consensus or, when there is none, by majority vote
+  - Approve and merge balance pull requests once the team has agreed to the change (GitHub account required); each pull request needs 2 approvals from Senior Members, with the author counting as one and the team lead counting as a Senior Member
+  - Can call a vote on any team matter, such as balance changes, membership, team lead elections, and statute changes
+  - Balance Team Discord role, in-game avatar, and forum flair
+- ↓ **Election:** the team lead is elected by majority vote of Senior Members or appointed by the previous team lead, with a 3-month cooldown between elections in normal situations.
+- **Team Lead**
+  - Point of contact with the board and other teams
+  - Breaks ties in votes
+  - Can bypass the 2-approval rule to keep things moving when activity is low
+  - Balance Team Lead Discord role, in-game avatar, and forum flair
+- ↓ **Going inactive:** the team lead can move inactive Senior Members to Inactive Member, and they can be restored by the team lead or a majority vote of Senior Members.
+- **Inactive Member**
+  - No obligations, GitHub permissions, or vote
+  - View access to team channels, not pinged
+  - Can be asked for advice from their experience
+ 
+ 
+##### Removal
+Team members may be removed by the team lead or by a majority vote of the Senior Members, due to inactivity or no longer being suitable for the position.
+ 
+##### Changing the statute
+Changes to this statute are decided by a majority vote of the Senior Members.
+ 
 ### Game Team
 
 For more information, see the following page:
