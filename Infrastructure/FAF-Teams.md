@@ -2,7 +2,7 @@
 title: FAF Teams
 description: 
 published: true
-date: 2026-12-13T22:02:31.710Z
+date: 2026-12-19T17:17:38.886Z
 tags: 
 editor: markdown
 dateCreated: 2021-08-31T09:45:45.963Z
@@ -205,13 +205,14 @@ Board.
 ###### FAF Tournament Manager:
 - hybrid_
 ##### FAF Senior TDs:
-- Rhaelya
 - Strydxr
+- wlsn
 ##### FAF TDs:
 - Fearghal
 - Tagada
 - Farms aka TheWeakie
 - Sainse
+- Rhaelya
 - Paradox_of_War
 - Vindex
 - LoliChan
